@@ -1,0 +1,50 @@
+.load-more-container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    
+}
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    width: 100vw;
+}
+.product{
+    padding: 20px;
+    border: 2px solid;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background-color: rgb(241, 231, 231);
+}
+.product img{
+    width: 250px;
+    height: 250px;
+}
+.button-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.button-container button{
+    padding: 15px 30px;
+    margin: 10px;
+    background-color:pink ;
+    font-weight: bold;
+    border-radius: 12px;
+    font-size: 1.2rem;
+    box-shadow: 0px 0px 5px #444e3f;
+    border: 1px solid palevioletred;
+    margin-bottom: 100px;
+    margin-top: 30px;
+}
+.button-container button:hover{
+    background-color: palevioletred;
+}
+.button-container p{
+    font-size: 25px;
+    font-weight: bold;
+}

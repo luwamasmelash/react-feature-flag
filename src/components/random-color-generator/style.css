@@ -1,0 +1,29 @@
+.color-btn{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.name-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 60px;
+    margin-top: 50px;
+    flex-direction: column;
+    gap: 50px;
+}
+.color-btn{
+     margin-top: 20px;
+     display: flex;
+     gap: 2px;
+}
+.color-btn > button{
+    padding: 10px 10px;
+    border-radius: 6px;
+    border: 1px solid #f53e4a;
+    background-color: greenyellow;
+}
+.color-btn > button:hover {
+   background-color: rgb(106, 165, 17); 
+}

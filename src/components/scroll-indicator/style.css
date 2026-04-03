@@ -1,0 +1,38 @@
+
+.top-container {
+    position: fixed;
+    background-color: #000000;
+    z-index: 1;
+    top: 0;
+    width: 100%;
+    text-align: center;
+}
+.top-container h1 {
+    color: aliceblue;
+    font-size: 2.2rem;
+}
+.scroll-progress-tracking-container {
+    width: 100%;
+    height: 10px;
+    background-color: #aaf900;
+}
+.current-progress-bar {
+    height: 100%;
+    background-color: #8b02b5;
+    width: 0%;
+}
+.data-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.data-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 40px;
+}
+.data-container p{
+    font-size: 1.1rem;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
